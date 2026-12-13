@@ -1,202 +1,202 @@
 {
   "https://animelife.top/": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:34.779708",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:49.514579",
     "status": 200
   },
   "https://animelife.top/catalog": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:35.001489",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:49.760134",
     "status": 200
   },
   "https://animelife.top/top": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:35.222645",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:50.006006",
     "status": 200
   },
   "https://animelife.top/schedule": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:35.451344",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:50.254208",
     "status": 200
   },
   "https://animelife.top/collections": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:35.669716",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:50.495326",
     "status": 200
   },
   "https://animelife.top/season": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:35.876438",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:50.727618",
     "status": 200
   },
   "https://animelife.top/community": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:36.086187",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:50.941703",
     "status": 200
   },
   "https://animelife.top/random": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:36.298977",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:51.156913",
     "status": 200
   },
   "https://animelife.top/scene": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:36.498707",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:51.390426",
     "status": 200
   },
   "https://animelife.top/changelog": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:36.670629",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:51.595976",
     "status": 200
   },
   "https://animelife.top/genre/action": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:36.839494",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:51.804956",
     "status": 200
   },
   "https://animelife.top/genre/adventure": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:37.015377",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:52.010814",
     "status": 200
   },
   "https://animelife.top/genre/comedy": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:37.183020",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:52.239313",
     "status": 200
   },
   "https://animelife.top/genre/drama": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:37.356436",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:52.433847",
     "status": 200
   },
   "https://animelife.top/genre/fantasy": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:37.521456",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:52.642859",
     "status": 200
   },
   "https://animelife.top/genre/romance": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:37.721723",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:52.849262",
     "status": 200
   },
   "https://animelife.top/genre/sci-fi": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:37.896218",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:53.055333",
     "status": 200
   },
   "https://animelife.top/genre/mystery": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:38.068252",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:53.268844",
     "status": 200
   },
   "https://animelife.top/genre/horror": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:38.239042",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:53.531962",
     "status": 200
   },
   "https://animelife.top/genre/thriller": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:38.411329",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:53.738631",
     "status": 200
   },
   "https://animelife.top/genre/psychological": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:38.614362",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:53.944287",
     "status": 200
   },
   "https://animelife.top/genre/slice-of-life": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:38.788437",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:54.156757",
     "status": 200
   },
   "https://animelife.top/genre/supernatural": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:38.957011",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:54.371371",
     "status": 200
   },
   "https://animelife.top/genre/school": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:39.129811",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:54.587920",
     "status": 200
   },
   "https://animelife.top/genre/sports": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:39.298431",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:54.815167",
     "status": 200
   },
   "https://animelife.top/genre/mecha": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:39.479930",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:55.039628",
     "status": 200
   },
   "https://animelife.top/theme/isekai": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:39.654070",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:55.267494",
     "status": 200
   },
   "https://animelife.top/theme/reincarnation": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:39.824346",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:55.474811",
     "status": 200
   },
   "https://animelife.top/theme/time-travel": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:39.989521",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:55.708615",
     "status": 200
   },
   "https://animelife.top/theme/survival": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:40.164590",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:55.914124",
     "status": 200
   },
   "https://animelife.top/best/2026": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:40.330089",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:56.121106",
     "status": 200
   },
   "https://animelife.top/best/2025": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:40.498259",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:56.346925",
     "status": 200
   },
   "https://animelife.top/best/2024": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:40.670084",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:56.553124",
     "status": 200
   },
   "https://animelife.top/year/2026": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:40.842309",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:56.768101",
     "status": 200
   },
   "https://animelife.top/year/2025": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:41.012402",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:56.980305",
     "status": 200
   },
   "https://animelife.top/year/2024": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:41.182748",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:57.195770",
     "status": 200
   },
   "https://animelife.top/type/tv": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:41.358312",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:57.411859",
     "status": 200
   },
   "https://animelife.top/type/movie": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:41.533665",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:57.628141",
     "status": 200
   },
   "https://animelife.top/type/ova": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:41.702824",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:57.835938",
     "status": 200
   },
   "https://animelife.top/anime/6149-chibi-maruko-chan-1995": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:48.886767",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:06.275822",
     "status": 200
   },
   "https://animelife.top/anime/29643-6hp-six-hearts-princess": {
@@ -205,8 +205,8 @@
     "status": 200
   },
   "https://animelife.top/anime/63240-fanren-xiu-xian-zhuan-mulan-zhi-zhan": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:44.728781",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:01.425017",
     "status": 200
   },
   "https://animelife.top/anime/61214-aotu-shijie-reborn": {
@@ -255,8 +255,8 @@
     "status": 200
   },
   "https://animelife.top/anime/61967-black-clover-2nd-season": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:42.080451",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:58.255521",
     "status": 200
   },
   "https://animelife.top/anime/48824-blue-archive-pvs": {
@@ -265,8 +265,8 @@
     "status": 200
   },
   "https://animelife.top/anime/61323-ao-no-hako-season-2": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:43.850695",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:00.348271",
     "status": 200
   },
   "https://animelife.top/anime/32353-bonobono-tv-2016": {
@@ -280,8 +280,8 @@
     "status": 200
   },
   "https://animelife.top/anime/62651-cang-yuan-tu-3": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:46.454440",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:03.525558",
     "status": 200
   },
   "https://animelife.top/anime/64718-ghost-meets-gal": {
@@ -290,13 +290,13 @@
     "status": 200
   },
   "https://animelife.top/anime/59088-tokyo-revengers-santen-sensou-hen": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:46.102540",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:03.318397",
     "status": 200
   },
   "https://animelife.top/anime/50250-chiikawa": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:42.420046",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:58.676800",
     "status": 200
   },
   "https://animelife.top/anime/60598-da-li-si-rizhi-3rd-season": {
@@ -310,13 +310,13 @@
     "status": 200
   },
   "https://animelife.top/anime/235-meitantei-conan": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:44.188644",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:00.788779",
     "status": 200
   },
   "https://animelife.top/anime/64505-diamond-no-ace-act-ii-second-season-part-2": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:45.246501",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:02.057883",
     "status": 200
   },
   "https://animelife.top/anime/65216-dinoster-gonglyongsuhodae-4th-season": {
@@ -335,8 +335,8 @@
     "status": 200
   },
   "https://animelife.top/anime/8687-doraemon-2005": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:46.624967",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:03.733773",
     "status": 200
   },
   "https://animelife.top/anime/35686-doraemon-2005-specials": {
@@ -355,8 +355,8 @@
     "status": 200
   },
   "https://animelife.top/anime/63367-dragon-ball-super-beerus": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:44.528527",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:01.213671",
     "status": 200
   },
   "https://animelife.top/anime/64848-duel-masters-lost-danzai-no-shounen": {
@@ -395,13 +395,13 @@
     "status": 200
   },
   "https://animelife.top/anime/9874-touhou-niji-sousaku-doujin-anime-musou-kakyou": {
-    "date": "2026-12-07",
-    "timestamp": "2026-12-07T22:38:33.823662",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:08.121112",
     "status": 200
   },
   "https://animelife.top/anime/36686-hifuu-katsudou-kiroku-the-sealed-esoteric-history": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:49.908663",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:07.485536",
     "status": 200
   },
   "https://animelife.top/anime/57314-benghuai-xing-qiong-tiedao-qian-xing-ji-you-pvs": {
@@ -420,8 +420,8 @@
     "status": 200
   },
   "https://animelife.top/anime/61469-steel-ball-run-jojo-no-kimyou-na-bouken": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:41.874437",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:58.049803",
     "status": 200
   },
   "https://animelife.top/anime/63157-keroro-gunsou": {
@@ -435,263 +435,263 @@
     "status": 200
   },
   "https://animelife.top/anime/16498-shingeki-no-kyojin": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:50.604587",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:08.540334",
     "status": 200
   },
   "https://animelife.top/anime/1535-death-note": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:50.777784",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:08.754514",
     "status": 200
   },
   "https://animelife.top/anime/5114-fullmetal-alchemist-brotherhood": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:50.950650",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:08.966873",
     "status": 200
   },
   "https://animelife.top/anime/30276-one-punch-man": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:51.114468",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:09.184563",
     "status": 200
   },
   "https://animelife.top/anime/38000-kimetsu-no-yaiba": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:51.287572",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:09.403205",
     "status": 200
   },
   "https://animelife.top/anime/31964-boku-no-hero-academia": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:51.458932",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:09.609309",
     "status": 200
   },
   "https://animelife.top/anime/11757-sword-art-online": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:51.627302",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:09.820781",
     "status": 200
   },
   "https://animelife.top/anime/11061-hunter-x-hunter-2011": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:51.795067",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:10.025017",
     "status": 200
   },
   "https://animelife.top/anime/20-naruto": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:51.969260",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:10.257646",
     "status": 200
   },
   "https://animelife.top/anime/40748-jujutsu-kaisen": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:52.145042",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:10.471236",
     "status": 200
   },
   "https://animelife.top/anime/22319-tokyo-ghoul": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:52.322421",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:10.692859",
     "status": 200
   },
   "https://animelife.top/anime/32281-kimi-no-na-wa": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:52.497204",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:10.907482",
     "status": 200
   },
   "https://animelife.top/anime/25777-shingeki-no-kyojin-season-2": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:52.664437",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:11.144105",
     "status": 200
   },
   "https://animelife.top/anime/9253-steins-gate": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:52.831682",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:11.355210",
     "status": 200
   },
   "https://animelife.top/anime/1735-naruto-shippuuden": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:53.006276",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:11.572768",
     "status": 200
   },
   "https://animelife.top/anime/33486-boku-no-hero-academia-2nd-season": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:53.182380",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:11.778710",
     "status": 200
   },
   "https://animelife.top/anime/21-one-piece": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:42.249473",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:58.461811",
     "status": 200
   },
   "https://animelife.top/anime/35760-shingeki-no-kyojin-season-3": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:53.352269",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:11.999842",
     "status": 200
   },
   "https://animelife.top/anime/28851-koe-no-katachi": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:53.529078",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:12.212975",
     "status": 200
   },
   "https://animelife.top/anime/38524-shingeki-no-kyojin-season-3-part-2": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:53.698934",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:12.428000",
     "status": 200
   },
   "https://animelife.top/anime/19815-no-game-no-life": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:53.874681",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:12.643750",
     "status": 200
   },
   "https://animelife.top/anime/1575-code-geass-hangyaku-no-lelouch": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:54.227076",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:13.072017",
     "status": 200
   },
   "https://animelife.top/anime/31240-re-zero-kara-hajimeru-isekai-seikatsu": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:54.046174",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:12.857461",
     "status": 200
   },
   "https://animelife.top/anime/23273-shigatsu-wa-kimi-no-uso": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:54.400900",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:13.278938",
     "status": 200
   },
   "https://animelife.top/anime/36456-boku-no-hero-academia-3rd-season": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:54.569941",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:13.487362",
     "status": 200
   },
   "https://animelife.top/anime/4224-toradora": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:54.737811",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:13.696494",
     "status": 200
   },
   "https://animelife.top/anime/32182-mob-psycho-100": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:54.915833",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:13.908609",
     "status": 200
   },
   "https://animelife.top/anime/20507-noragami": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:55.260622",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:14.325341",
     "status": 200
   },
   "https://animelife.top/anime/40028-shingeki-no-kyojin-the-final-season": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:55.092944",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:14.116602",
     "status": 200
   },
   "https://animelife.top/anime/31043-boku-dake-ga-inai-machi": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:55.428376",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:14.539996",
     "status": 200
   },
   "https://animelife.top/anime/22199-akame-ga-kill": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:55.597234",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:14.748461",
     "status": 200
   },
   "https://animelife.top/anime/24833-ansatsu-kyoushitsu": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:55.943221",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:15.172934",
     "status": 200
   },
   "https://animelife.top/anime/269-bleach": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:55.770588",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:14.964152",
     "status": 200
   },
   "https://animelife.top/anime/23755-nanatsu-no-taizai": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:56.120810",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:15.387613",
     "status": 200
   },
   "https://animelife.top/anime/6547-angel-beats": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:56.293643",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:15.606576",
     "status": 200
   },
   "https://animelife.top/anime/20583-haikyuu": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:56.466264",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:15.836329",
     "status": 200
   },
   "https://animelife.top/anime/37779-yakusoku-no-neverland": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:56.815451",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:16.271437",
     "status": 200
   },
   "https://animelife.top/anime/30831-kono-subarashii-sekai-ni-shukufuku-wo": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:56.636708",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:16.060889",
     "status": 200
   },
   "https://animelife.top/anime/10620-mirai-nikki-tv": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:56.989500",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:16.481475",
     "status": 200
   },
   "https://animelife.top/anime/21881-sword-art-online-ii": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:57.166676",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:16.706690",
     "status": 200
   },
   "https://animelife.top/anime/1-cowboy-bebop": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:57.334406",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:16.922611",
     "status": 200
   },
   "https://animelife.top/anime/9919-ao-no-exorcist": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:57.669821",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:17.338605",
     "status": 200
   },
   "https://animelife.top/anime/22535-kiseijuu-sei-no-kakuritsu": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:57.843428",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:17.546091",
     "status": 200
   },
   "https://animelife.top/anime/30-shinseiki-evangelion": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:57.501109",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:17.128627",
     "status": 200
   },
   "https://animelife.top/anime/199-sen-to-chihiro-no-kamikakushi": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:58.005463",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:17.762438",
     "status": 200
   },
   "https://animelife.top/anime/33352-violet-evergarden": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:58.343479",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:18.181599",
     "status": 200
   },
   "https://animelife.top/anime/44511-chainsaw-man": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:58.175837",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:17.973865",
     "status": 200
   },
   "https://animelife.top/anime/37450-seishun-buta-yarou-wa-bunny-girl-senpai-no-yume-wo-minai": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:58.510138",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:18.396647",
     "status": 200
   },
   "https://animelife.top/anime/38691-dr-stone": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:58.676699",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:18.609856",
     "status": 200
   },
   "https://animelife.top/anime/2904-code-geass-hangyaku-no-lelouch-r2": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:58.847371",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:18.835182",
     "status": 200
   },
   "https://animelife.top/anime/37999-kaguya-sama-wa-kokurasetai-tensai-tachi-no-renai-zunousen": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:59.017574",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:19.049876",
     "status": 200
   },
   "https://animelife.top/anime/28223-death-parade": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:59.697132",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:19.896179",
     "status": 200
   },
   "https://animelife.top/anime/42163-arknights": {
@@ -705,198 +705,198 @@
     "status": 200
   },
   "https://animelife.top/anime/34572-black-clover": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:59.191698",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:19.259529",
     "status": 200
   },
   "https://animelife.top/anime/38408-boku-no-hero-academia-4th-season": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:59.528284",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:19.686581",
     "status": 200
   },
   "https://animelife.top/anime/50265-spy-x-family": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:59.362554",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:19.471238",
     "status": 200
   },
   "https://animelife.top/anime/27899-tokyo-ghoul-a": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:59.868823",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:20.110000",
     "status": 200
   },
   "https://animelife.top/anime/34134-one-punch-man-2nd-season": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:18:00.040911",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:20.317275",
     "status": 200
   },
   "https://animelife.top/anime/14719-jojo-no-kimyou-na-bouken-tv": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:18:00.209656",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:20.524032",
     "status": 200
   },
   "https://animelife.top/anime/18679-kill-la-kill": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:18:00.553685",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:20.951164",
     "status": 200
   },
   "https://animelife.top/anime/6702-fairy-tail": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:18:00.730491",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:21.169615",
     "status": 200
   },
   "https://animelife.top/anime/37521-vinland-saga": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:18:00.386477",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:20.737745",
     "status": 200
   },
   "https://animelife.top/anime/35849-darling-in-the-franxx": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:18:00.905912",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:21.375717",
     "status": 200
   },
   "https://animelife.top/anime/40456-kimetsu-no-yaiba-movie-mugen-ressha-hen": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:18:01.078090",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:21.583633",
     "status": 200
   },
   "https://animelife.top/anime/11111-another": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:18:01.245753",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:21.791319",
     "status": 200
   },
   "https://animelife.top/anime/3588-soul-eater": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:18:01.413864",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:22.001081",
     "status": 200
   },
   "https://animelife.top/anime/2001-tengen-toppa-gurren-lagann": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:18:01.586536",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:22.207518",
     "status": 200
   },
   "https://animelife.top/anime/35790-tate-no-yuusha-no-nariagari": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:18:01.757210",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:22.412919",
     "status": 200
   },
   "https://animelife.top/anime/28999-charlotte": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:18:01.922043",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:22.630480",
     "status": 200
   },
   "https://animelife.top/anime/29803-overlord": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:18:02.263262",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:23.046444",
     "status": 200
   },
   "https://animelife.top/anime/47778-kimetsu-no-yaiba-yuukaku-hen": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:18:02.095864",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:22.838948",
     "status": 200
   },
   "https://animelife.top/anime/13601-psycho-pass": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:18:02.434635",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:23.256485",
     "status": 200
   },
   "https://animelife.top/anime/28171-shokugeki-no-souma": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:18:02.606281",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:23.464877",
     "status": 200
   },
   "https://animelife.top/anime/37510-mob-psycho-100-ii": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:18:02.778850",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:23.646423",
     "status": 200
   },
   "https://animelife.top/anime/9989-ano-hi-mita-hana-no-namae-wo-bokutachi-wa-mada-shiranai": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:18:02.951558",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:23.857914",
     "status": 200
   },
   "https://animelife.top/anime/42897-horimiya": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:18:03.119080",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:24.071884",
     "status": 200
   },
   "https://animelife.top/anime/37430-tensei-shitara-slime-datta-ken": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:18:03.291443",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:24.281074",
     "status": 200
   },
   "https://animelife.top/anime/32937-kono-subarashii-sekai-ni-shukufuku-wo-2": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:18:03.458924",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:24.486737",
     "status": 200
   },
   "https://animelife.top/anime/15809-hataraku-maou-sama": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:18:03.793823",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:24.903900",
     "status": 200
   },
   "https://animelife.top/anime/28121-dungeon-ni-deai-wo-motomeru-no-wa-machigatteiru-darou-ka": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:18:03.628785",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:24.693889",
     "status": 200
   },
   "https://animelife.top/anime/34933-kakegurui": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:18:03.963573",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:25.113517",
     "status": 200
   },
   "https://animelife.top/anime/226-elfen-lied": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:18:04.304336",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:25.527454",
     "status": 200
   },
   "https://animelife.top/anime/8074-highschool-of-the-dead": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:18:04.480935",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:25.737131",
     "status": 200
   },
   "https://animelife.top/anime/10087-fate-zero": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:18:04.657098",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:25.945481",
     "status": 200
   },
   "https://animelife.top/anime/39535-mushoku-tensei-isekai-ittara-honki-dasu": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:18:04.132928",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:25.320560",
     "status": 200
   },
   "https://animelife.top/anime/48583-shingeki-no-kyojin-the-final-season-part-2": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:18:04.823122",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:26.153676",
     "status": 200
   },
   "https://animelife.top/anime/14813-yahari-ore-no-seishun-love-comedy-wa-machigatteiru": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:18:04.996137",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:26.361918",
     "status": 200
   },
   "https://animelife.top/anime/30654-ansatsu-kyoushitsu-2nd-season": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:18:05.168820",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:26.567212",
     "status": 200
   },
   "https://animelife.top/anime/28891-haikyuu-second-season": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:18:05.342013",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:26.781217",
     "status": 200
   },
   "https://animelife.top/anime/34599-made-in-abyss": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:18:05.507259",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:26.987246",
     "status": 200
   },
   "https://animelife.top/anime/31478-bungou-stray-dogs": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:18:05.680399",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:27.202369",
     "status": 200
   },
   "https://animelife.top/anime/121-fullmetal-alchemist": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:18:06.027098",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:27.623686",
     "status": 200
   },
   "https://animelife.top/anime/63938-cardfight-vanguard-divinez-unmei-seisen-hen": {
@@ -915,8 +915,8 @@
     "status": 200
   },
   "https://animelife.top/anime/61987-kusuriya-no-hitorigoto-3rd-season": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:42.632034",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:58.888785",
     "status": 200
   },
   "https://animelife.top/anime/65119-maomao-no-hitorigoto-3rd-season": {
@@ -930,128 +930,128 @@
     "status": 200
   },
   "https://animelife.top/anime/38671-enen-no-shouboutai": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:18:05.847873",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:27.412613",
     "status": 200
   },
   "https://animelife.top/anime/55809-xian-ni": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:42.825674",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:59.094577",
     "status": 200
   },
   "https://animelife.top/anime/60988-tian-guan-cifu-short-films": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:42.997028",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:59.300785",
     "status": 200
   },
   "https://animelife.top/anime/64534-koori-no-jouheki-2nd-season": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:43.167501",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:59.513450",
     "status": 200
   },
   "https://animelife.top/anime/61603-ao-ashi-season-2": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:43.335805",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:59.720118",
     "status": 200
   },
   "https://animelife.top/anime/56524-tunshi-xingkong-4th-season": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:43.676851",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:59:59.929948",
     "status": 200
   },
   "https://animelife.top/anime/59953-mushen-ji": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:43.508105",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:00.136963",
     "status": 200
   },
   "https://animelife.top/anime/64398-guangyin-zhi-wai-2": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:44.019689",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:00.573372",
     "status": 200
   },
   "https://animelife.top/anime/44042-holo-no-graffiti": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:44.360362",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:00.998821",
     "status": 200
   },
   "https://animelife.top/anime/65004-yuanshen-donghua-duanpian": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:44.898443",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:01.640047",
     "status": 200
   },
   "https://animelife.top/anime/51836-douluo-dalu-ii-jueshi-tangmen": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:45.070255",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:01.848928",
     "status": 200
   },
   "https://animelife.top/anime/63801-ranma-1-2-2024-3rd-season": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:45.414649",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:02.266156",
     "status": 200
   },
   "https://animelife.top/anime/64979-benghuai-xing-qiong-tiedao-donghua-duanpian": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:45.584572",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:02.475565",
     "status": 200
   },
   "https://animelife.top/anime/47405-wanmei-shijie": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:45.757603",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:02.685639",
     "status": 200
   },
   "https://animelife.top/anime/966-crayon-shin-chan": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:45.927031",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:02.898513",
     "status": 200
   },
   "https://animelife.top/anime/61578-seitokai-ni-mo-ana-wa-aru": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:46.283229",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:03.111630",
     "status": 200
   },
   "https://animelife.top/anime/63409-doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:46.796582",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:03.945627",
     "status": 200
   },
   "https://animelife.top/anime/63293-hotaru-no-yomeiri": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:47.141755",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:04.371541",
     "status": 200
   },
   "https://animelife.top/anime/51289-zhe-tian": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:47.321489",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:04.578941",
     "status": 200
   },
   "https://animelife.top/anime/64340-tempal-item-no-chikara": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:46.971365",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:04.163133",
     "status": 200
   },
   "https://animelife.top/anime/63042-meitantei-precure": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:47.500689",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:04.784407",
     "status": 200
   },
   "https://animelife.top/anime/62248-yi-nian-yong-heng-wanjie-ji": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:47.675486",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:04.993927",
     "status": 200
   },
   "https://animelife.top/anime/60534-koupen-chan": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:47.848127",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:05.213295",
     "status": 200
   },
   "https://animelife.top/anime/41409-wushen-zhuzai": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:48.022676",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:05.426845",
     "status": 200
   },
   "https://animelife.top/anime/62484-chitose-kun-wa-ramune-bin-no-naka-part-2": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:48.196412",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:05.635243",
     "status": 200
   },
   "https://animelife.top/anime/63140-yasei-no-last-boss-ga-arawareta-2nd-season": {
@@ -1060,53 +1060,53 @@
     "status": 200
   },
   "https://animelife.top/anime/53913-tensei-shitara-ken-deshita-ii": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:48.531263",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:05.848124",
     "status": 200
   },
   "https://animelife.top/anime/64503-yozakura-san-chi-no-daisakusen-2nd-season-part-2": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:48.708980",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:06.062534",
     "status": 200
   },
   "https://animelife.top/anime/61557-nitian-xie-shen-nian-fan": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:49.568372",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:06.691067",
     "status": 200
   },
   "https://animelife.top/anime/59787-romelia-senki": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:49.060878",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:06.483977",
     "status": 200
   },
   "https://animelife.top/anime/54437-lian-qi-shi-wan-nian": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:49.235320",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:06.896909",
     "status": 200
   },
   "https://animelife.top/anime/53876-pokemon-2023": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:49.400039",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:07.061771",
     "status": 200
   },
   "https://animelife.top/anime/61014-toaru-anbu-no-item": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:49.743050",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:07.269007",
     "status": 200
   },
   "https://animelife.top/anime/63382-kyouran-reijou-nia-liston-byoujaku-reijou-ni-tensei-shita": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:50.258971",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:07.906260",
     "status": 200
   },
   "https://animelife.top/anime/63396-oneechan-gokko": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:50.085441",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:07.693000",
     "status": 200
   },
   "https://animelife.top/anime/63431-tsuihou-sareta-cheat-fuyo-majutsushi-wa-kimama-na-second": {
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T02:17:50.430377",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T01:00:08.331069",
     "status": 200
   },
   "https://animelife.top/anime/60601-tensei-kizoku-kantei-skill-de-nariagaru-3rd-season": {
