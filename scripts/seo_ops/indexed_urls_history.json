@@ -1,197 +1,197 @@
 {
   "https://animelife.top/": {
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T06:20:10.775307",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T04:12:24.812280",
     "status": 200
   },
   "https://animelife.top/catalog": {
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T06:20:11.006228",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T04:12:25.060674",
     "status": 200
   },
   "https://animelife.top/top": {
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T06:20:11.229941",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T04:12:25.303815",
     "status": 200
   },
   "https://animelife.top/schedule": {
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T06:20:11.464292",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T04:12:25.559073",
     "status": 200
   },
   "https://animelife.top/collections": {
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T06:20:11.687074",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T04:12:25.824057",
     "status": 200
   },
   "https://animelife.top/season": {
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T06:20:11.885811",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T04:12:26.087884",
     "status": 200
   },
   "https://animelife.top/community": {
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T06:20:12.140632",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T04:12:26.326615",
     "status": 200
   },
   "https://animelife.top/random": {
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T06:20:12.309487",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T04:12:26.547281",
     "status": 200
   },
   "https://animelife.top/scene": {
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T06:20:12.488996",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T04:12:26.772656",
     "status": 200
   },
   "https://animelife.top/changelog": {
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T06:20:12.699340",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T04:12:26.984328",
     "status": 200
   },
   "https://animelife.top/genre/action": {
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T06:20:12.878376",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T04:12:27.188683",
     "status": 200
   },
   "https://animelife.top/genre/adventure": {
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T06:20:13.050941",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T04:12:27.455088",
     "status": 200
   },
   "https://animelife.top/genre/comedy": {
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T06:20:13.224525",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T04:12:27.668194",
     "status": 200
   },
   "https://animelife.top/genre/drama": {
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T06:20:13.438320",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T04:12:27.916937",
     "status": 200
   },
   "https://animelife.top/genre/fantasy": {
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T06:20:13.655271",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T04:12:28.128850",
     "status": 200
   },
   "https://animelife.top/genre/romance": {
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T06:20:13.824594",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T04:12:28.388813",
     "status": 200
   },
   "https://animelife.top/genre/sci-fi": {
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T06:20:13.993811",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T04:12:28.632394",
     "status": 200
   },
   "https://animelife.top/genre/mystery": {
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T06:20:14.162996",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T04:12:28.852277",
     "status": 200
   },
   "https://animelife.top/genre/horror": {
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T06:20:14.329311",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T04:12:29.062646",
     "status": 200
   },
   "https://animelife.top/genre/thriller": {
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T06:20:14.501620",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T04:12:29.310832",
     "status": 200
   },
   "https://animelife.top/genre/psychological": {
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T06:20:14.671448",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T04:12:29.522604",
     "status": 200
   },
   "https://animelife.top/genre/slice-of-life": {
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T06:20:14.848664",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T04:12:29.734589",
     "status": 200
   },
   "https://animelife.top/genre/supernatural": {
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T06:20:15.016449",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T04:12:29.945437",
     "status": 200
   },
   "https://animelife.top/genre/school": {
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T06:20:15.184782",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T04:12:30.185566",
     "status": 200
   },
   "https://animelife.top/genre/sports": {
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T06:20:15.383957",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T04:12:30.401806",
     "status": 200
   },
   "https://animelife.top/genre/mecha": {
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T06:20:15.551219",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T04:12:30.612286",
     "status": 200
   },
   "https://animelife.top/theme/isekai": {
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T06:20:15.723472",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T04:12:30.860613",
     "status": 200
   },
   "https://animelife.top/theme/reincarnation": {
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T06:20:15.900583",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T04:12:31.074951",
     "status": 200
   },
   "https://animelife.top/theme/time-travel": {
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T06:20:16.071365",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T04:12:31.285868",
     "status": 200
   },
   "https://animelife.top/theme/survival": {
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T06:20:16.244357",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T04:12:31.504738",
     "status": 200
   },
   "https://animelife.top/best/2026": {
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T06:20:16.413318",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T04:12:31.715949",
     "status": 200
   },
   "https://animelife.top/best/2025": {
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T06:20:16.593332",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T04:12:31.942615",
     "status": 200
   },
   "https://animelife.top/best/2024": {
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T06:20:16.787768",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T04:12:32.154110",
     "status": 200
   },
   "https://animelife.top/year/2026": {
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T06:20:16.964311",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T04:12:32.390455",
     "status": 200
   },
   "https://animelife.top/year/2025": {
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T06:20:17.140031",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T04:12:32.605971",
     "status": 200
   },
   "https://animelife.top/year/2024": {
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T06:20:17.312058",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T04:12:32.819086",
     "status": 200
   },
   "https://animelife.top/type/tv": {
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T06:20:17.488434",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T04:12:33.036378",
     "status": 200
   },
   "https://animelife.top/type/movie": {
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T06:20:17.664363",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T04:12:33.249888",
     "status": 200
   },
   "https://animelife.top/type/ova": {
-    "date": "2026-12-15",
-    "timestamp": "2026-12-15T06:20:17.838157",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T04:12:33.462440",
     "status": 200
   },
   "https://animelife.top/anime/6149-chibi-maruko-chan-1995": {
